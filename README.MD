@@ -1,6 +1,6 @@
 
 
-\_\_Задание 1\_\_
+Задание 1
 
 
 
@@ -24,23 +24,23 @@
 
 ```
 
-SELECT stor.store\_id, st.first\_name, st.last\_name, cit.city, COUNT(cus.store\_id) FROM store stor
+SELECT stor.store_id, st.first_name, st.last_name, cit.city, COUNT(cus.store_id) FROM store stor
 
-LEFT JOIN staff st ON manager\_staff\_id=st.staff\_id
+LEFT JOIN staff st ON manager_staff_id=st.staff_id
 
-LEFT JOIN city cit ON stor.address\_id =cit.city\_id
+LEFT JOIN city cit ON stor.address_id =cit.city_id
 
-LEFT JOIN address a ON st.address\_id = a.address\_id
+LEFT JOIN address a ON st.address_id = a.address_id
 
-LEFT JOIN customer cus ON cus.store\_id=st.staff\_id
+LEFT JOIN customer cus ON cus.store_id=st.staff_id
 
-GROUP BY store\_id;
+GROUP BY store_id;
 
-SELECT COUNT(customer\_id) FROM customer;
+SELECT COUNT(customer_id) FROM customer;
 
-SELECT store\_id FROM customer
+SELECT store_id FROM customer
 
-GROUP BY store\_id;
+GROUP BY store_id;
 
 
 
@@ -52,13 +52,13 @@ GROUP BY store\_id;
 
 
 
-!\[alt\_text](images/image1.png "image\_tooltip")
+![alt_text](images/image1.png)
 
 
 
 
 
-\_\_Задание 2\_\_
+__Задание 2__
 
 
 
@@ -70,7 +70,7 @@ GROUP BY store\_id;
 
 ```
 
-SELECT COUNT(film\_id) 
+SELECT COUNT(film_id) 
 
 FROM film 
 
@@ -84,13 +84,13 @@ WHERE length > (SELECT AVG(length) FROM film);
 
 
 
-!\[alt\_text](images/image2.png "image\_tooltip")
+![alt_text](images/image2.png)
 
 
 
 
 
-\_\_Задание 3\_\_
+__Задание 3__
 
 
 
@@ -100,13 +100,13 @@ WHERE length > (SELECT AVG(length) FROM film);
 
 
 
-!\[alt\_text](images/image3.png "image\_tooltip")
+![alt_text](images/image3.png)
 
 
 
 
 
-\_\_Задание 4\_\_\*
+__Задание 4__*
 
 
 
@@ -116,13 +116,13 @@ WHERE length > (SELECT AVG(length) FROM film);
 
 
 
-!\[alt\_text](images/image4.png "image\_tooltip")
+![alt_text](images/image4.png)
 
 
 
 
 
-\_\_Задание 5\_\_\*
+__Задание 5__*
 
 
 
@@ -132,7 +132,7 @@ WHERE length > (SELECT AVG(length) FROM film);
 
 
 
-!\[alt\_text](images/image5.png "image\_tooltip")
+![alt_text](images/image5.png)
 
 
 
